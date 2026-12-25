@@ -1,16 +1,19 @@
-## Hi there 👋
+# Greetings, I'm MagnetGrimes
 
-<!--
-**MagnetGrimes/MagnetGrimes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · Turkish native, Romanian speaker
 
-Here are some ideas to get you started:
+> Sup — Indie hacker • Python & Flask • learning Polish • guitar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves language learning and space. Usually outside when the weather cooperates.
+
+**What do you work with?**
+`Kotlin` · `Python` · `C++ & Python` · `TypeScript & Node.js` · `Perl` · `PHP` · `Python & Django`.
+
+**What are you working on right now?**
+Learning Zig and Bash; Building a parser for an obscure format; Exploring APIs.
+
+**What are you interested in?**
+Mostly self-hosting and web performance.
+
+_Feel free to reach out if something here resonates._
